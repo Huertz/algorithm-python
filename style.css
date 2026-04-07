@@ -227,13 +227,15 @@ code, pre {
   color: var(--accent);
 }
 
-.topic-list a.disabled {
+.topic-list a.disabled,
+.topic-list a[aria-disabled="true"] {
   color: var(--text-muted);
   pointer-events: none;
   cursor: default;
 }
 
-.topic-list a.disabled:hover {
+.topic-list a.disabled:hover,
+.topic-list a[aria-disabled="true"]:hover {
   text-decoration: none;
 }
 
